@@ -1,6 +1,6 @@
 <div align="center">
   ⛓️ <a href="https://github.com">
-    <img src="https://komarev.com" alt="Nulls Revived" />
+    <img src="https://komarev.com "/ghpvc/?username=Bl00DS4K3S&label=Nulls+Revived&color=68496e&labelColor=211f2c&style=flat" alt="Nulls Revived" />
   </a>
 </div>
 
