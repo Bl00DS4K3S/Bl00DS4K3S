@@ -1,5 +1,5 @@
 <a href="https://github.com">
-  <img src="https://komarev.com⛓️+Nulls+Revived&color=68496e&style=flat" alt="Nulls Revived" />
+  <img src="https://komarev.com +Nulls+Revived&color=68496e&style=flat" alt="Nulls Revived" />
 </a>
 
 <!-- Header Banner via Capsule Render -->
