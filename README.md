@@ -1,6 +1,8 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <a href="https://github.com">
+    <img src="https://komarev.com" alt="Nulls Revived" />
+  </a>
 </div>
 
 <!-- Typing SVG Lore Quote -->
