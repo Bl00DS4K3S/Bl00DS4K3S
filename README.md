@@ -1,15 +1,18 @@
-<a href="https://github.com">
-  <img src="https://komarev.com +Nulls+Revived&color=68496e&style=flat" alt="Nulls Revived" />
-</a>
-
-<!-- Header Banner via Capsule Render -->
+<!-- Header Banner -->
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
+  <img src="https://vercel.app" width="100%" />
 </div>
 
 <!-- Typing SVG Lore Quote -->
 <div align="center">
   <img src="https://demolab.com." alt="Typing SVG" />
+</div>
+
+<!-- Clickable Counter Badge -->
+<div align="center">
+  <a href="https://github.com">
+    <img src="https://komarev.com" alt="Nulls Revived" />
+  </a>
 </div>
 
 ---
