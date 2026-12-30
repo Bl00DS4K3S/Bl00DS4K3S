@@ -5,7 +5,7 @@
 
 <!-- Typing SVG Lore Quote -->
 <div align="center">
-  <img src="https://demolab.com..." alt="Typing SVG" />
+  <img src="https://demolab.com." alt="Typing SVG" />
 </div>
 
 ---
@@ -15,8 +15,8 @@
 
 - 👑 **Role:** Developer / Redstone Architect / Lore Keeper
 - 🎭 **Affiliations:** `NULL` • `Purgatory` • `Far Lands`
-- 🛠️ **Currently Building:** [Your Current Project Name]
-- 💬 **Ask me about:** [Your Favorite Languages, Minecraft, or Redstone]
+- 🛠️ **Currently Building:** Something in the void...
+- 💬 **Ask me about:** Minecraft, Redstone, or Coding
 
 ---
 
