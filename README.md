@@ -1,5 +1,8 @@
-<!-- Header Banner -->
-https://komarev.com?username=Bl00DS4K3S&label=Nulls+Revived&color=68496e&labelColor=211f2c&style=flat
+<div align="center">
+  ⛓️ <a href="https://github.com">
+    <img src="https://komarev.com" alt="Nulls Revived" />
+  </a>
+</div>
 
 <!-- Typing SVG Lore Quote -->
 <div align="center">
