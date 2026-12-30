@@ -1,16 +1,43 @@
-## Hi there 👋
+<!-- Header Banner via Capsule Render -->
+<div align="center">
+  <img src="https://vercel.app" width="100%"/>
+</div>
 
-<!--
-**Bl00DS4K3S/Bl00DS4K3S** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing SVG Lore Quote -->
+<div align="center">
+  <img src="https://demolab.com..." alt="Typing SVG" />
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📜 `cat /archives/about_me.txt`
+> *"There is no world where you don't tear apart everything you touch."*
+
+- 👑 **Role:** Developer / Redstone Architect / Lore Keeper
+- 🎭 **Affiliations:** `NULL` • `Purgatory` • `Far Lands`
+- 🛠️ **Currently Building:** [Your Current Project Name]
+- 💬 **Ask me about:** [Your Favorite Languages, Minecraft, or Redstone]
+
+---
+
+### ⚔️ Arsenal & Tech Stack
+<div align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</div>
+
+---
+
+### 📊 Server & Contribution Stats
+<div align="center">
+  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://vercel.app" />
+</div>
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://vercel.app" width="100%"/>
+</div>
+
